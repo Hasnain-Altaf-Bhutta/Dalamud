@@ -110,7 +110,7 @@ Corrections and improvements to this guide are welcome. Please read [CONTRIBUTIN
 
 ## Links
 
-- [Dalamud](https://dalamud.com) — Dalamud guide website
+- [Dalamud](https://dalamud.org) — Dalamud guide website
 - Official Dalamud repository: https://github.com/goatcorp/Dalamud
 - Dalamud documentation: https://dalamud.dev/
 - XIVLauncher: https://goatcorp.github.io/
